@@ -3,6 +3,7 @@
 <p>简体中文&nbsp;&nbsp;·&nbsp;&nbsp;<a href="./README-EN.md">English</a></p>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <img src="./assets/hero.svg" alt="Skysheep — 本地 AI、数据产品与数字实验" width="100%">
 </picture>
 
@@ -23,8 +24,7 @@ Hi，我是Skysheep<br>
 
 </div>
 
-<details>
-<summary><div align="center"><h2 align="center">构建方向</h2></div></summary>
+<h2 align="center">构建方向</h2>
 
 <div align="center">
 
@@ -42,16 +42,13 @@ Hi，我是Skysheep<br>
 
 </div>
 
-</details>
-
-<details>
-<summary><div align="center"><h2 align="center">精选项目</h2></div></summary>
+<h2 align="center">精选项目</h2>
 
 <div align="center">
 
 <p>
   <strong><a href="https://github.com/Sky-scrape/SkySheep">SkySheep</a></strong><br>
-  跑在你电脑上的开源 AI Agent 工作台：能看、能做，每一步都先询问你。<br>
+  多模型协作与双会话接力工作台：支持圆桌 / 团队 / 对抗模板与交接复述核验，敏感操作默认确认、可回滚。<br>
   <sub>Python · Windows · Local-first AI</sub>
 </p>
 
@@ -62,14 +59,24 @@ Hi，我是Skysheep<br>
 </p>
 
 <p>
-  <strong><a href="https://github.com/Sky-scrape/daijiezou">daijiezou</a></strong><br>
-  像素风舆情操盘模拟游戏：发帖、买热搜、带节奏，把你的「知乎概念股」抬上天。<br>
-  <sub>JavaScript · Game · Hackathon</sub>
+  <strong><a href="https://github.com/Sky-scrape/ClipLine">ClipLine</a></strong><br>
+  轻量化桌面顶部图文常驻挂架：文本 / 链接 / 图片 / 文件 / 文件夹，一挂即用，一键直贴。<br>
+  <sub>TypeScript · Tauri · Rust</sub>
+</p>
+
+<p>
+  <strong><a href="https://github.com/Sky-scrape/format-workshop">format-workshop</a></strong><br>
+  中英文经管论文无损重排 + 投稿格式合规报告。本地运行，0 字词改动，每处修改可审计。<br>
+  <sub>Python · Flask · python-docx</sub>
+</p>
+
+<p>
+  <strong><a href="https://github.com/Sky-scrape/boss-job-apply">boss-job-apply</a></strong><br>
+  跨平台 BOSS直聘求职与自动投递 AI Agent Skill：批量投递、会话 API 核验与定制化 HR 打招呼。<br>
+  <sub>JavaScript · CDP · Agent Skill</sub>
 </p>
 
 </div>
-
-</details>
 
 <h2 align="center">轨迹</h2>
 

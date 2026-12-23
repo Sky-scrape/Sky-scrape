@@ -3,6 +3,7 @@
 <p><a href="./README.md">简体中文</a>&nbsp;&nbsp;·&nbsp;&nbsp;English</p>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <img src="./assets/hero.svg" alt="Skysheep — local AI, data products, and digital experiments" width="100%">
 </picture>
 
@@ -23,8 +24,7 @@ An idle dreamer
 
 </div>
 
-<details>
-<summary><div align="center"><h2 align="center">Building with</h2></div></summary>
+<h2 align="center">Building with</h2>
 
 <div align="center">
 
@@ -42,16 +42,13 @@ An idle dreamer
 
 </div>
 
-</details>
-
-<details>
-<summary><div align="center"><h2 align="center">Selected projects</h2></div></summary>
+<h2 align="center">Selected projects</h2>
 
 <div align="center">
 
 <p>
   <strong><a href="https://github.com/Sky-scrape/SkySheep">SkySheep</a></strong><br>
-  An open-source local AI Agent workspace that can see, act, and ask before each step.<br>
+  A multi-model collaboration & two-session relay workspace with reusable roundtable/team/debate templates, handoff verification, and rollback-safe confirmations.<br>
   <sub>Python · Windows · Local-first AI</sub>
 </p>
 
@@ -62,14 +59,24 @@ An idle dreamer
 </p>
 
 <p>
-  <strong><a href="https://github.com/Sky-scrape/daijiezou">daijiezou</a></strong><br>
-  A pixel-art simulation game where posts, hot searches, and public opinion move your fictional stock price.<br>
-  <sub>JavaScript · Game · Hackathon</sub>
+  <strong><a href="https://github.com/Sky-scrape/ClipLine">ClipLine</a></strong><br>
+  A lightweight top-of-screen rack for text, links, images, files, and folders — pin once, paste in one click.<br>
+  <sub>TypeScript · Tauri · Rust</sub>
+</p>
+
+<p>
+  <strong><a href="https://github.com/Sky-scrape/format-workshop">format-workshop</a></strong><br>
+  Lossless reformatting and submission compliance reports for Chinese/English economics & management papers — local, zero wording edits, fully auditable.<br>
+  <sub>Python · Flask · python-docx</sub>
+</p>
+
+<p>
+  <strong><a href="https://github.com/Sky-scrape/boss-job-apply">boss-job-apply</a></strong><br>
+  Cross-platform BOSS直聘 (zhipin.com) job-search and batch-apply AI Agent Skill with conversation-API verification and tailored HR intros.<br>
+  <sub>JavaScript · CDP · Agent Skill</sub>
 </p>
 
 </div>
-
-</details>
 
 <h2 align="center">Trajectory</h2>
 
